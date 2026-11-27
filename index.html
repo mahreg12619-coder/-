@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>بوابة فيديوهات الفريق</title>
+  <style>
+    body {
+      font-family: Tahoma, Arial, sans-serif;
+      background: #0f1318;
+      color: #f1f5f9;
+      margin: 0;
+      padding: 24px;
+    }
+    .box {
+      max-width: 720px;
+      margin: auto;
+      background: #181e26;
+      border: 1px solid #2b3544;
+      border-radius: 14px;
+      padding: 24px;
+    }
+    h1 {
+      margin-top: 0;
+      font-size: 24px;
+      text-align: center;
+    }
+    p.sub {
+      color: #94a3b8;
+      text-align: center;
+      margin-bottom: 24px;
+      font-size: 15px;
+    }
+    .btn {
+      display: block;
+      text-decoration: none;
+      text-align: center;
+      padding: 18px;
+      border-radius: 12px;
+      font-size: 19px;
+      font-weight: bold;
+      margin-bottom: 16px;
+      transition: transform 0.12s ease, opacity 0.12s ease;
+    }
+    .btn:hover {
+      opacity: 0.92;
+      transform: translateY(-1px);
+    }
+    .btn-upload {
+      background: #16a34a;
+      color: #ffffff;
+    }
+    .btn-download {
+      background: #2563eb;
+      color: #ffffff;
+    }
+    .notes {
+      background: #11161d;
+      border: 1px solid #242e3d;
+      border-radius: 10px;
+      padding: 16px;
+      margin-top: 20px;
+      font-size: 14px;
+      line-height: 1.8;
+      color: #cbd5e1;
+    }
+    .notes strong {
+      color: #f8fafc;
+    }
+  </style>
+</head>
+<body>
+  <div class="box">
+    <h1>مركز فيديوهات القناة</h1>
+    <p class="sub">اختر المطلوب مباشرة — الرفع والتحميل يتم عبر Google Drive لأي حجم ملف</p>
+
+    <!-- غيّر الرابط بالأسفل إلى رابط مجلد upload -->
+    <a class="btn btn-upload" href="https://drive.google.com/drive/folders/12pcvKvK9rGwicxw7BjnmLrEXAqn3MKfQ?usp=sharing" target="_blank">
+      رفع فيديو التصوير (مجلد upload)
+    </a>
+
+    <!-- غيّر الرابط بالأسفل إلى رابط مجلد download -->
+    <a class="btn btn-download" href="https://drive.google.com/drive/folders/106T3xKvP7RcnXgh77ZaTtwVgOjLbvNN4?usp=sharing" target="_blank">
+      تحميل الفيديو الجاهز للنشر (مجلد download)
+    </a>
+
+    <div class="notes">
+      <strong>طريقة العمل السريعة للفريق:</strong><br />
+      1. المصوّر يضغط على الزر الأخضر، ويسحب الفيديو أو يختاره لرفعه إلى مجلد <strong>upload</strong>.<br />
+      2. بعد انتهاء المونتاج ورفع النسخة النهائية في مجلد <strong>download</strong>، يضغط الفريق على الزر الأزرق لتحميلها.<br />
+      3. يُفضّل تسمية الملف بوضوح مثل: <code>الحلقة_5_كاميرا1.mp4</code>.
+    </div>
+  </div>
+</body>
+</html>
